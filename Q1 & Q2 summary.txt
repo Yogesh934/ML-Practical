@@ -1,0 +1,41 @@
+Q1. A real - estate company wants to estimate the selling price of residental properties across diffrent regions to assist buyers,sellers and agents in making informed decisions. develop a solution and provide recommendations for pricing strategy
+
+1. Predict residential property selling prices.
+ On The Basis of this Factors property selling prices are decided :- 
+Area
+Location
+Bedrooms
+Bathrooms
+Parking
+
+Insights
+Larger houses command higher prices.
+Premium locations have significantly higher valuations.
+Additional amenities increase property value.
+
+
+Risks
+Market fluctuations.
+Economic changes.
+Seasonal demand variations.
+
+SUMMMARY
+Use model-predicted price as benchmark.
+Adjust price based on local market trends.
+Review pricing quarterly.
+Focus premium marketing on high-value locations.
+
+Q2.
+
+News Aggregation Project – Business Interpretation Report Summary
+
+Business Interpretation Summary:
+
+The NLP-based news classification system successfully organizes news articles into relevant categories and groups similar articles together. The analysis shows that keywords, article content, and topic-specific terms play a major role in determining article categories. The solution reduces manual effort in content management, improves content discoverability, and enables users to access relevant news more efficiently.
+
+News Aggregation Project – Decision-Making Summary
+
+Decision-Making Summary:
+
+The implemented news classification and clustering solution can automate content organization and improve user experience on the platform. Management should deploy the system to categorize incoming articles, identify trending topics, reduce duplicate content, and provide personalized news recommendations. This will increase user engagement, improve content management efficiency, and support data-driven editorial decisions while continuously monitoring model performance and emerging news topics.
+
