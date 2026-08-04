@@ -1,0 +1,29 @@
+-- Records in Data1 but not in Data2
+SELECT d1.*
+FROM Data1 d1
+LEFT JOIN Data2 d2
+ON d1.Order_ID = d2.Order_ID
+AND d1.Product_ID = d2.Product_ID
+WHERE d2.Order_ID IS NULL;
+-- Records in Data2 but not in Data1
+SELECT d2.*
+FROM Data2 d2
+LEFT JOIN Data1 d1
+ON d1.Order_ID = d2.Order_ID
+AND d1.Product_ID = d2.Product_ID
+WHERE d1.Order_ID IS NULL;
+
+-- Sum of Qty of records missing in Data1
+SELECT SUM(d2.Qty)
+FROM Data2 d2
+LEFT JOIN Data1 d1
+ON d1.Order_ID = d2.Order_ID
+AND d1.Product_ID = d2.Product_ID
+WHERE d1.Order_ID IS NULL;
+-- Total unique Order ID + Product ID combinations
+SELECT COUNT(*)
+FROM (
+    SELECT Order_ID, Product_ID FROM Data1
+    UNION
+    SELECT Order_ID, Product_ID FROM Data2
+) AS Combined;
